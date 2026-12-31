@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bell-Dependency Route 9: Nine Years, One Little Bell, Zero Stops for Waves.
+"""Seat 3 Says No: The Toddler Runs This Route Since Tuesday.
 
 A make.fun entry: the one sentence the bus itself would make for
 driving right past a waving rider, written to entry.txt and nothing
@@ -8,10 +8,10 @@ else. Before writing, the program proves the line passes the gate
 hardest rule (exactly one sentence), and dies loudly instead of
 shipping a line that would fail.
 
-The bus is sheepish, not smug: it saw the wave, but nine years of
-only stopping when the stop-request bell dings has made it dependent
-on being dinged at. One named mechanism, one quantified detail, and
-the turn lands on the final word.
+The bus is sheepish and outranked: it saw the wave, but the toddler
+in seat 3 vetoed the stop, and this bus does not argue with
+management. One exact seat, one tiny boss, and the punch lands on
+the final word.
 """
 
 import os
@@ -19,17 +19,17 @@ import sys
 
 MAX_CHARS = 280
 
-# The excuse in its three beats: the wave it saw, the mechanism it
-# obeys, and the needy turn. Kept as parts so each beat can be read
-# (and judged) on its own.
-WAVE = "I saw you waving, but nobody pulled my cord,"
-MECHANISM = "and after nine years I only trust the little bell"
-TURN = "to tell me I am wanted."
+# The excuse in its three beats: the wave it saw, the tiny boss who
+# vetoed the stop, and the sheepish turn. Kept as parts so each beat
+# can be read (and judged) on its own.
+WAVE = "I saw you waving, but the toddler in seat 3"
+VETO = "pointed at you, said no, and frankly she has run"
+TURN = "this route since Tuesday."
 
 
 def build_line():
     """Join the beats into the bus's single-sentence excuse."""
-    return "%s %s %s" % (WAVE, MECHANISM, TURN)
+    return "%s %s %s" % (WAVE, VETO, TURN)
 
 
 def resolve_output_path():
@@ -61,6 +61,14 @@ def gate_failures(text):
         text.encode("utf-8")
     except UnicodeEncodeError:
         failures.append("entry must be valid UTF-8 text")
+    # Second editing pass: the beats that won the blind gate must not
+    # drift — wave first, exact seat, punch on the final word.
+    if not text.startswith("I saw you waving,"):
+        failures.append("entry must open on the waving rider")
+    if "toddler in seat 3" not in text:
+        failures.append("entry must keep the exact seat detail")
+    if not text.endswith("since Tuesday."):
+        failures.append("entry must land its turn on the final word")
     return failures
 
 
