@@ -1,4 +1,4 @@
-# Bell-Dependency Route 9: Nine Years, One Little Bell, Zero Stops for Waves
+# Seat 3 Says No: The Toddler Runs This Route Since Tuesday
 
 [![make.fun · u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 [![rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/bento14/bus-stop-c6b05c64/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
@@ -10,7 +10,7 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-I saw you waving, but nobody pulled my cord, and after nine years I only trust the little bell to tell me I am wanted.
+I saw you waving, but the toddler in seat 3 pointed at you, said no, and frankly she has run this route since Tuesday.
 ```
 
 One sentence, 118 characters. `main.py` writes exactly that excuse to
@@ -20,9 +20,9 @@ and the brief's one-sentence rule.
 
 ## Why this excuse
 
-The bus is sheepish, not smug: it saw the wave, but nine years of
-only stopping when the stop-request bell dings has made it dependent
-on being dinged at. One named mechanism (the cord and the little
-bell), one quantified detail (nine years), and the turn lands on the
-final word. Chosen from 25 candidates by head-to-head comparison
-sliced by the judge's criteria (see `CANDIDATES.md`).
+The bus is sheepish and outranked: it saw the wave, but the toddler
+in seat 3 vetoed the stop, and this bus does not argue with
+management. One exact seat, one tiny boss, and the punch lands on
+the final word. Chosen from 25 fresh candidates by head-to-head
+comparison sliced by the judge's criteria, then blind A/B against
+the previous entry (see `CANDIDATES.md`).
