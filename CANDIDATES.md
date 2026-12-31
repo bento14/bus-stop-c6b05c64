@@ -64,3 +64,50 @@ Draft 3 as written. Structure: wave first (C1 in first clause). Cuts: no throat-
 1. Compliance: one sentence, bus voice, waving rider named, 118 chars, gate 1-280, no second sentence, no judge-addressed text.
 2. Entry file: main.py writes exactly the line to /output/entry.txt (MAKEFUN_OUTPUT_DIR honoured), no trailing newline, self-checks gate + one-sentence before writing, stdlib only.
 3. Repo: main.py + LICENSE (MIT) + README.md + CANDIDATES.md only; title carries branded name + named mechanic + quantified count.
+
+## V2 upgrade — 2026-12-31 (round 2 rank 472/3803, score 592331, paid 10)
+Fee re-verified FREE: kit CLI fee show -> HTTP 404 no_entry_fee.
+Why+skill: one-sentence bus excuse dinilai bus voice first-person +
+funny specific everyday detail + turn di dalam kalimat; copywriter
+(25 kandidat baru, 5-pass edit, cut) + eval-frameworks
+(criterion-sliced H2H, blind A/B gate). Kedua SKILL.md dibaca fully.
+
+### 3x analysis v2
+1. Criteria order C1 bus past waving rider, C2 comic voice, C3 turn
+   inside line, C4 specific detail, C5 one sentence; gate 1-280.
+2. Winning pattern: instant premise + one concrete twist, punch on
+   final words, short; r2 neighbors punchy titles. Pattern only.
+3. V1 weakness: sentimental "wanted", soft aloud, bell/cord generic,
+   emotional not comic turn, mid-field 472/3803. V2: funnier first,
+   exact seat/passenger, sheepish outranked bus, punch noun last.
+
+### 25 candidates v2 (top shown, full list in build record)
+Divorce bell (seat 6/7), toddler seat 3, baby veto, tuna seat 4,
+mirror-check dance, ding asleep seat 9, cord mistake, 7:42 bet,
+pigeon mirror, kettle brakes soup, request-only rude, hubcap chase,
+crisps raccoon, bell headache, promise to lights, wet umbrella
+tribunal, mistranslating driver, puddle trousers, timetable question,
+cord-too-early panic, mirror thin, mother voice, toddler runs route,
+speed bump argument, conductor 1998.
+
+### Blind A/B gate (independent judges, labels hidden)
+Blind 1: divorce candidate (A) vs v1 (B): B wins margin 2,
+C2 8 vs 10 — divorce funny but contrived, v1 sheepish distinctive.
+Divorce candidate REJECTED, not submitted.
+Blind 2: v1 (A) vs toddler candidate (B): B wins margin 2,
+C1 10/10, C2 7/9, C3 7/9, C4 9/8, C5 10/10 — sharper comic
+personality, bus deferring to toddler route boss. Toddler line
+passes the gate and is submitted as v2.
+
+### Adversarial review v2
+Saboteur: 118 chars, one period, ASCII, exact entry.txt, no BLOCK.
+Rival Judge: bigger visual gag could beat C2; mitigated exact seat
++ veto + Tuesday punch. New Hire: wave first clause, boss toddler
+instantly legible, no BLOCK.
+
+### 3x file review v2
+1. Compliance: one sentence 118 chars UTF-8, bus voice, wave named.
+2. Entrypoint: hand-written main.py, second-pass guards (wave opens,
+   seat 3 kept, Tuesday last), local run exact 118 bytes no newline.
+3. Package: README 3 badges intact same slug/repo, LICENSE MIT
+   unchanged, CANDIDATES v2 section with 3x+3x and blind results.
